@@ -15,8 +15,8 @@ public class BFSTemplate {
         while (s.hasNext()) {
             int start = s.nextInt();
             int end = s.nextInt();
-            if (data.containsKey(end)) {
-                data.get(end).add(end);
+            if (data.containsKey(start)) {
+                data.get(start).add(end);
             } else {
                 data.put(start, new ArrayList<Integer>());
                 data.get(start).add(end);
